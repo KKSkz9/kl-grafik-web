@@ -1,0 +1,10 @@
+{
+  "name": "KL График",
+  "short_name": "KL График",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0E1225",
+  "theme_color": "#1F2A6B",
+  "icons": [{ "src": "icon.png", "sizes": "432x432", "type": "image/png", "purpose": "any" }]
+}
